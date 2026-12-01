@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "peggy --format es -o src/parser.generated.js src/parser.peggy"
+    "build": "peggy --format es -o src/parser.generated.js src/parser.peggy",
+    "test": "npm run build && node --test"
   },
   "devDependencies": {
     "peggy": "5.1.1"
