@@ -1,0 +1,7 @@
+=begin
+Минимальная и максимальная температура для каждого сезона.
+=cut
+var station := [[Северная]];
+var winter := list(-20.0, 0.0);
+var summer := list(+12.0, 30.0);
+var ranges := list(${winter}, ${summer});

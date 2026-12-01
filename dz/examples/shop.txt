@@ -1,0 +1,8 @@
+* Стоимость каждого способа доставки
+var currency := [[RUB]];
+var courier := 299.0;
+var pickup := 0.0;
+var delivery := list(
+  list([[Курьер]], ${courier}),
+  list([[Самовывоз]], ${pickup})
+);
